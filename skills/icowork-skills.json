@@ -21,16 +21,6 @@
       "isDefault": true
     },
     {
-      "name": "taobaocao-html-ai",
-      "description": "Báo cáo theo nhận diện VNPT AI có menu ở trên. Xuất file HTML",
-      "input": "Tài liệu, số liệu, ghi chú",
-      "output": "Báo cáo HTML một tệp",
-     "author": "VNPT AI",
-      "version": "1.0.0",
-      "folder": "taobaocao-html-ai",
-      "isDefault": true
-    },
-    {
       "name": "phanloaivanban-recommend-ai",
       "description": "Phân loại văn bản đến eOffice và đề xuất đơn vị/người xử lý. Gợi ý trong chat",
       "input": "File văn bản đến (PDF/Word)",
@@ -38,36 +28,6 @@
       "author": "VNPT AI",
       "version": "1.0.0",
       "folder": "phanloaivanban-recommend-ai",
-      "isDefault": true
-    },
-    {
-      "name": "tao-slide-html-ai",
-      "description": "Chuyển nội dung báo cáo thành slide trình chiếu. Xuất file HTML",
-      "input": "Báo cáo, số liệu, dàn ý",
-      "output": "Slide HTML",
-      "author": "VNPT AI",
-      "version": "1.0.0",
-      "folder": "tao-slide-html-ai",
-      "isDefault": true
-    },
-    {
-      "name": "tao-slide-logo-html-ai",
-      "description": "Chuyển nội dung báo cáo thành slide trình chiếu HTML, logo VNPT AI. Xuất file HTML",
-      "input": "Báo cáo, số liệu, dàn ý",
-      "output": "Slide HTML theo nhận diện VNPT AI",
-      "author": "VNPT AI",
-      "version": "1.0.0",
-      "folder": "tao-slide-logo-html-ai",
-      "isDefault": true
-    },
-    {
-      "name": "danh-gia-tai-lieu-html-ai",
-      "description": "Rà soát tài liệu trình lãnh đạo (PPTX/DOCX/PDF) gồm kết luận gửi được chưa, nêu vấn đề và cách sửa. Xuất file HTML",
-      "input": "File tờ trình/đề xuất",
-      "output": "Danh sách lỗi, góp ý, bản sửa",
-      "author": "VNPT AI",
-      "version": "1.0.0",
-      "folder": "danh-gia-tai-lieu-html-ai",
       "isDefault": true
     },
     {
