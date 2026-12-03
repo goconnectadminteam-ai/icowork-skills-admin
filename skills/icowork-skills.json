@@ -69,6 +69,16 @@
       "version": "2.0.0",
       "folder": "phan-loai-chuyen-tiep-van-ban-eoffice",
       "isDefault": false
+    },
+    {
+      "name": "phan-loai-van-ban-vnpt-tap-doan",
+      "description": "Đọc văn bản eOffice đến cấp Tập đoàn VNPT và đề xuất Ban, đơn vị thành viên hoặc Viễn thông tỉnh Xử lý chính, Phối hợp, Xem để biết. Chỉ đề xuất, không tự chuyển văn bản",
+      "input": "Một hoặc nhiều văn bản eOffice đang mở, tệp đính kèm hoặc nội dung dán vào",
+      "output": "Bảng phân giao theo vai trò kèm căn cứ và độ tin cậy; file báo cáo HTML khi người dùng yêu cầu",
+      "author": "VNPT AI",
+      "version": "1.0.0",
+      "folder": "phan-loai-van-ban-vnpt-tap-doan",
+      "isDefault": false
     }
   ]
 }
