@@ -59,6 +59,16 @@
       "version": "1.0.0",
       "folder": "truc-quan-hoa-log",
       "isDefault": true
+    },
+    {
+      "name": "phan-loai-chuyen-tiep-van-ban-eoffice",
+      "description": "Đọc văn bản eOffice đến Công ty VNPT AI và đề xuất đơn vị Xử lý chính, Phối hợp, Xem để biết kèm căn cứ nhiệm vụ. Chỉ đề xuất, không tự chuyển văn bản",
+      "input": "Văn bản eOffice đang mở, tệp đính kèm hoặc nội dung dán vào",
+      "output": "Bảng phân giao theo vai trò kèm căn cứ; file báo cáo HTML khi người dùng yêu cầu",
+      "author": "VNPT AI",
+      "version": "2.0.0",
+      "folder": "phan-loai-chuyen-tiep-van-ban-eoffice",
+      "isDefault": false
     }
   ]
 }
